@@ -6,10 +6,7 @@ pipeline {
         disableConcurrentBuilds()
     }
 
-    environment {
-        MYSQL_ROOT_PASSWORD = credentials('mysql-root-password')
-        DB_PASSWORD = credentials('donation-db-password')
-    }
+
 
     stages {
 
